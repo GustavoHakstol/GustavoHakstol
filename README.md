@@ -14,7 +14,7 @@ My main focus is **backend development, system architecture, performance, integr
   <a href="https://github.com/GustavoHakstol">
     <img src="https://img.shields.io/badge/GitHub-GUSTAVOHAKSTOL-181717?style=for-the-badge&logo=github" />
   </a>
-  <a href="https://instagram.com/gu.hakstol">
+  <a href="https://instagram.com/guhakstol">
     <img src="https://img.shields.io/badge/Instagram-@GUHAKSTOL-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
